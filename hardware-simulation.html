@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASTRA Hardware Prototype</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;padding:25px;
+  background:#f3effb;
+  font-family:Arial,sans-serif;
+  color:#321052;
+}
+h1{text-align:center}
+.subtitle{text-align:center;color:#756589}
+.board{
+  max-width:1000px;margin:30px auto;
+  padding:25px;background:white;
+  border-radius:18px;
+  box-shadow:0 5px 25px #32105218;
+}
+.circuit{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  align-items:center;
+}
+.part{
+  min-height:135px;
+  padding:18px;
+  border:2px solid #bba6d7;
+  border-radius:14px;
+  background:#faf8ff;
+  text-align:center;
+  position:relative;
+}
+.part h3{margin:8px 0}
+.symbol{font-size:38px}
+.esp{
+  background:#e9e0fa;
+  border:3px solid #623a91;
+  min-height:210px;
+}
+.pin{
+  display:inline-block;
+  background:#623a91;
+  color:white;
+  border-radius:5px;
+  padding:5px 8px;
+  font-size:11px;
+  margin:3px;
+}
+.wire{
+  border-top:3px dashed #8c65bc;
+  text-align:center;
+  color:#76529c;
+  font-size:12px;
+  padding-top:7px;
+}
+.indicator{
+  width:20px;height:20px;
+  border-radius:50%;
+  background:#aaa;
+  margin:10px auto;
+}
+.on{
+  background:red;
+  box-shadow:0 0 18px red;
+}
+.note{
+  text-align:center;
+  margin-top:25px;
+  color:#756589;
+  font-size:13px;
+}
+@media(max-width:650px){
+  .circuit{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<h1>ASTRA SMART SAFETY WEARABLE</h1>
+<p class="subtitle">Virtual Hardware Circuit Prototype</p>
+
+<div class="board">
+<div class="circuit">
+
+  <div class="part">
+    <div class="symbol">🔴</div>
+    <h3>SOS Push Button</h3>
+    <p>Emergency input</p>
+    <span class="pin">GPIO 18</span>
+  </div>
+
+  <div class="part esp">
+    <div class="symbol">▦</div>
+    <h3>ESP32 Controller</h3>
+    <p>Main microcontroller</p>
+    <span class="pin">GPIO 18</span>
+    <span class="pin">GPIO 19</span>
+    <span class="pin">UART</span>
+    <span class="pin">GND</span>
+  </div>
+
+  <div class="part">
+    <div class="symbol">📍</div>
+    <h3>NEO-6M GPS</h3>
+    <p>Location module</p>
+    <span class="pin">TX / RX</span>
+  </div>
+
+  <div class="part">
+    <div class="symbol">💡</div>
+    <h3>Red LED</h3>
+    <div class="indicator" id="led"></div>
+    <p id="ledText">Emergency indicator</p>
+  </div>
+
+  <div class="part">
+    <div class="symbol">🔊</div>
+    <h3>Buzzer</h3>
+    <p>Audible alarm</p>
+    <span class="pin">GPIO 21</span>
+  </div>
+
+  <div class="part">
+    <div class="symbol">🔋</div>
+    <h3>Rechargeable Battery</h3>
+    <p>Power supply</p>
+    <span class="pin">Power</span>
+  </div>
+
+</div>
+
+<p class="note">
+  Conceptual component layout. Dashed lines represent the
+  proposed signal connections, not verified physical wiring.
+</p>
+</div>
+</body>
+</html>

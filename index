@@ -1,0 +1,706 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#4b176f">
+  <title>ASTRA | Innovation that listens</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="app-shell">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <a class="brand" href="#" data-page-link="home">
+      <img src="assets/astra-logo.webp" alt="ASTRA logo">
+      <span>
+        <strong>ASTRA</strong>
+        <small>PERSONAL SAFETY NETWORK</small>
+      </span>
+    </a>
+
+    <div class="profile-card">
+      <div class="profile-avatar">A</div>
+      <div>
+        <strong>Your safety space</strong>
+        <small>Welcome to ASTRA</small>
+      </div>
+    </div>
+
+    <p class="nav-heading">YOUR WORKSPACE</p>
+
+    <nav class="navigation">
+      <button class="nav-item active" data-page="home">
+        <span class="nav-icon">⌂</span>Overview
+      </button>
+
+      <button class="nav-item" data-page="voice">
+        <span class="nav-icon">〰</span>Voice Assist
+      </button>
+
+      <button class="nav-item" data-page="community">
+        <span class="nav-icon">♧</span>Community
+      </button>
+
+      <button class="nav-item" data-page="journey">
+        <span class="nav-icon">↗</span>Safe Journey
+      </button>
+
+      <button class="nav-item" data-page="wearable">
+        <span class="nav-icon">◇</span>Smart Wearable
+      </button>
+
+      <button class="nav-item" data-page="contacts">
+        <span class="nav-icon">♡</span>Trusted Contacts
+      </button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="privacy-card">
+        <span class="privacy-icon">✦</span>
+        <strong>Safety with dignity</strong>
+        <p>
+          Your location and personal details should only
+          be shared with people you trust.
+        </p>
+      </div>
+
+      <small class="version">ASTRA PROTOTYPE · V1.0</small>
+    </div>
+
+  </aside>
+
+  <!-- MAIN APPLICATION -->
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <p class="overline">PERSONAL SAFETY NETWORK</p>
+        <h1 id="screen-title">Welcome to ASTRA</h1>
+      </div>
+
+      <div class="system-pill">
+        <span class="pulse-dot"></span>
+        Prototype ready
+      </div>
+    </header>
+
+
+    <!-- 1. OVERVIEW SCREEN -->
+    <section class="screen active" id="screen-home">
+
+      <div class="hero">
+
+        <div class="hero-copy">
+          <span class="hero-kicker">✦ YOUR SAFETY COMPANION</span>
+
+          <h2>
+            Move with confidence.<br>
+            <em>Never feel alone.</em>
+          </h2>
+
+          <p>
+            Innovation that listens, technology that protects.
+          </p>
+
+          <p class="hero-description">
+            ASTRA brings voice assistance, trusted contacts
+            and community support together in one
+            safety-focused experience.
+          </p>
+
+          <button class="button button-light" data-open-screen="voice">
+            Explore voice assist <span>→</span>
+          </button>
+        </div>
+
+        <div class="hero-logo-wrap">
+          <img src="assets/astra-logo.webp" alt="ASTRA logo">
+          <span>
+            INNOVATION THAT LISTENS<br>
+            TECHNOLOGY THAT PROTECTS
+          </span>
+        </div>
+
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+
+      </div>
+
+
+      <div class="section-title">
+        <div>
+          <p class="overline">AT A GLANCE</p>
+          <h2>Your safety overview</h2>
+        </div>
+
+        <span class="ready-label">
+          <span class="pulse-dot"></span> Ready
+        </span>
+      </div>
+
+
+      <div class="overview-grid">
+
+        <article class="metric-card">
+          <div class="metric-icon purple-icon">⌖</div>
+          <p>Location</p>
+          <strong id="location-status">Not shared</strong>
+          <small id="location-detail">Tap to request device location</small>
+          <button class="text-button" id="get-location">
+            Get my location →
+          </button>
+        </article>
+
+        <article class="metric-card">
+          <div class="metric-icon peach-icon">〰</div>
+          <p>Voice assistant</p>
+          <strong id="voice-status">Inactive</strong>
+          <small>Browser voice demo</small>
+          <button class="text-button" data-open-screen="voice">
+            Open voice assist →
+          </button>
+        </article>
+
+        <article class="metric-card">
+          <div class="metric-icon green-icon">♧</div>
+          <p>Community</p>
+          <strong>Demo network</strong>
+          <small>Sample responders only</small>
+          <button class="text-button" data-open-screen="community">
+            View community →
+          </button>
+        </article>
+
+      </div>
+
+
+      <div class="dashboard-grid">
+
+        <!-- SOS CARD -->
+        <article class="card sos-card">
+
+          <div class="card-topline">
+            <span class="overline">EMERGENCY ACTION</span>
+            <span class="tag tag-pink">ASTRA SOS</span>
+          </div>
+
+          <h2>Need help right now?</h2>
+
+          <p>
+            Press SOS to start the emergency demonstration.
+            No real alert will be sent.
+          </p>
+
+          <button class="sos-button" id="sos-button">
+            <span>✦</span>
+            SOS
+          </button>
+
+          <p class="sos-hint">
+            Use only for a controlled demo or when testing with consent.
+          </p>
+
+          <div class="notice" id="sos-status" aria-live="polite">
+            No active demo emergency.
+          </div>
+
+          <button class="text-button close-emergency"
+                  id="close-emergency" hidden>
+            Close demo emergency
+          </button>
+
+        </article>
+
+
+        <!-- FEATURE SHORTCUTS -->
+        <article class="card shortcuts-card">
+
+          <p class="overline">ASTRA FEATURES</p>
+          <h2>Go to a feature</h2>
+
+          <button class="shortcut" data-open-screen="journey">
+            <span class="shortcut-icon">↗</span>
+            <span>
+              <b>Safe Journey</b>
+              <small>Set a destination and check-in</small>
+            </span>
+            <strong>→</strong>
+          </button>
+
+          <button class="shortcut" data-open-screen="wearable">
+            <span class="shortcut-icon">◇</span>
+            <span>
+              <b>Smart Wearable</b>
+              <small>Try the virtual pendant</small>
+            </span>
+            <strong>→</strong>
+          </button>
+
+          <button class="shortcut" data-open-screen="contacts">
+            <span class="shortcut-icon">♡</span>
+            <span>
+              <b>Trusted Contacts</b>
+              <small>Manage demo contact list</small>
+            </span>
+            <strong>→</strong>
+          </button>
+
+        </article>
+
+      </div>
+
+      <p class="prototype-note">
+        Prototype only: ASTRA does not contact emergency services,
+        send SMS messages or notify real volunteers.
+        Do not rely on this demo in a real emergency.
+      </p>
+
+    </section>
+
+
+    <!-- 2. VOICE ASSIST SCREEN -->
+    <section class="screen" id="screen-voice">
+
+      <div class="screen-intro">
+        <p class="overline">HANDS-FREE SAFETY CONCEPT</p>
+        <h2>Voice Assist</h2>
+        <p>
+          Test the browser voice feature with the phrase
+          <b>“Astra, help me.”</b>
+        </p>
+      </div>
+
+      <div class="card voice-card">
+
+        <div class="voice-emblem">
+          <span>〰</span>
+        </div>
+
+        <p class="overline">ASTRA VOICE LISTENER</p>
+
+        <h2 id="voice-heading">Your voice is a signal</h2>
+
+        <p id="voice-description">
+          Start listening, then say “Astra, help me”.
+          Keep this page open while testing.
+        </p>
+
+        <div class="sound-bars" id="sound-bars">
+          <i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+        <div class="button-row">
+          <button class="button button-primary" id="start-voice">
+            Start listening
+          </button>
+
+          <button class="button button-secondary" id="stop-voice">
+            Stop / cancel
+          </button>
+        </div>
+
+        <div class="notice" id="voice-notice" aria-live="polite">
+          Microphone is off.
+        </div>
+
+      </div>
+
+      <div class="three-steps">
+
+        <article class="card step-card">
+          <span>01</span>
+          <h3>Listen</h3>
+          <p>
+            With permission, the browser listens while the page is active.
+          </p>
+        </article>
+
+        <article class="card step-card">
+          <span>02</span>
+          <h3>Confirm</h3>
+          <p>
+            A detected phrase starts a 10-second cancellation window.
+          </p>
+        </article>
+
+        <article class="card step-card">
+          <span>03</span>
+          <h3>Respond</h3>
+          <p>
+            If not cancelled, the local demo emergency state is activated.
+          </p>
+        </article>
+
+      </div>
+
+      <p class="prototype-note">
+        Voice recognition depends on browser support and may use
+        an online recognition service. It is not always-on or
+        guaranteed to detect distress.
+      </p>
+
+    </section>
+
+
+    <!-- 3. COMMUNITY SCREEN -->
+    <section class="screen" id="screen-community">
+
+      <div class="screen-intro">
+        <p class="overline">PEOPLE HELPING PEOPLE</p>
+        <h2>Community Network</h2>
+        <p>
+          A future opt-in network for trusted,
+          verified community responders.
+        </p>
+      </div>
+
+      <div class="community-hero">
+        <div>
+          <span class="hero-kicker">✦ STRONGER TOGETHER</span>
+          <h2>
+            Safety grows when<br>
+            communities connect.
+          </h2>
+          <p>
+            This prototype shows how a response workflow could look.
+          </p>
+        </div>
+
+        <div class="community-mark">♧</div>
+      </div>
+
+
+      <article class="card">
+
+        <div class="section-title compact">
+          <div>
+            <p class="overline">SAMPLE NETWORK</p>
+            <h2>Responder preview</h2>
+          </div>
+
+          <span class="tag tag-violet">SIMULATION</span>
+        </div>
+
+
+        <div class="responder-list">
+
+          <div class="responder">
+            <span class="responder-avatar">R</span>
+            <span class="responder-info">
+              <b>Demo responder 01</b>
+              <small>Sample volunteer profile</small>
+            </span>
+            <span class="availability">Available</span>
+          </div>
+
+          <div class="responder">
+            <span class="responder-avatar">M</span>
+            <span class="responder-info">
+              <b>Demo responder 02</b>
+              <small>Sample volunteer profile</small>
+            </span>
+            <span class="availability">Available</span>
+          </div>
+
+          <div class="responder">
+            <span class="responder-avatar">S</span>
+            <span class="responder-info">
+              <b>Demo responder 03</b>
+              <small>Sample volunteer profile</small>
+            </span>
+            <span class="availability">Available</span>
+          </div>
+
+        </div>
+
+        <button class="button button-primary" id="simulate-response">
+          Simulate volunteer response →
+        </button>
+
+        <div class="notice" id="community-notice" aria-live="polite">
+          No active response request. Activate the SOS demo first.
+        </div>
+
+      </article>
+
+      <p class="prototype-note">
+        These are fictional demo responders. No nearby person is
+        located or notified. A real system needs volunteer verification,
+        opt-in consent, secure backend delivery and safeguards against misuse.
+      </p>
+
+    </section>
+
+
+    <!-- 4. SAFE JOURNEY SCREEN -->
+    <section class="screen" id="screen-journey">
+
+      <div class="screen-intro">
+        <p class="overline">PLAN WITH CONFIDENCE</p>
+        <h2>Safe Journey</h2>
+        <p>
+          Set a destination and practise timed safety check-ins.
+        </p>
+      </div>
+
+
+      <div class="two-column">
+
+        <article class="card form-card">
+
+          <p class="overline">TRIP SETUP</p>
+          <h2>Plan your journey</h2>
+
+          <label for="destination">Destination</label>
+          <input id="destination" type="text"
+                 placeholder="e.g. College, home, office">
+
+          <label for="checkin-interval">Check-in reminder</label>
+
+          <select id="checkin-interval">
+            <option value="1">Every 1 minute (quick demo)</option>
+            <option value="5" selected>Every 5 minutes</option>
+            <option value="10">Every 10 minutes</option>
+            <option value="15">Every 15 minutes</option>
+          </select>
+
+          <button class="button button-primary full-width"
+                  id="start-journey">
+            Start journey
+          </button>
+
+          <button class="button button-secondary full-width"
+                  id="end-journey">
+            End journey
+          </button>
+
+        </article>
+
+
+        <article class="card journey-card">
+
+          <p class="overline">JOURNEY STATUS</p>
+
+          <div class="journey-symbol">↗</div>
+
+          <h2 id="journey-state">No active journey</h2>
+
+          <p id="journey-destination">
+            Your destination will appear here.
+          </p>
+
+          <div class="countdown" id="journey-countdown">
+            --:--
+          </div>
+
+          <small>Until your next check-in reminder</small>
+
+          <button class="button button-secondary full-width"
+                  id="safe-checkin">
+            I'm safe — check in
+          </button>
+
+          <div class="notice" id="journey-notice">
+            Start a journey to activate the demo timer.
+          </div>
+
+        </article>
+
+      </div>
+
+      <p class="prototype-note">
+        The timer runs only while this page is open.
+        It does not automatically contact anyone if a check-in is missed.
+      </p>
+
+    </section>
+
+
+    <!-- 5. SMART WEARABLE SCREEN -->
+    <section class="screen" id="screen-wearable">
+
+      <div class="screen-intro">
+        <p class="overline">CONNECTED SAFETY CONCEPT</p>
+        <h2>Smart Wearable</h2>
+        <p>
+          Explore a virtual pendant inspired by a compact emergency device.
+        </p>
+      </div>
+
+
+      <div class="two-column">
+
+        <article class="card wearable-preview">
+
+          <div class="pendant">
+            <div class="pendant-face">✦</div>
+          </div>
+
+          <h2>ASTRA Pulse</h2>
+          <p>Virtual emergency pendant</p>
+
+          <span class="device-pill">
+            <span class="pulse-dot"></span>
+            Simulator connected
+          </span>
+
+        </article>
+
+
+        <article class="card device-controls">
+
+          <p class="overline">DEVICE CONTROLS</p>
+          <h2>Wearable simulator</h2>
+
+          <div class="device-row">
+            <span>Connection</span>
+            <b>Simulated</b>
+          </div>
+
+          <div class="device-row">
+            <span>Battery</span>
+            <b id="battery-value">92%</b>
+          </div>
+
+          <div class="battery-track">
+            <div id="battery-fill"></div>
+          </div>
+
+          <p class="helper-text">
+            This is a software simulation.
+            No physical wearable is connected.
+          </p>
+
+          <button class="button button-primary full-width"
+                  id="wearable-sos">
+            Press wearable SOS
+          </button>
+
+          <button class="button button-secondary full-width"
+                  id="battery-use">
+            Simulate battery use
+          </button>
+
+          <div class="notice" id="wearable-notice">
+            Virtual device is ready.
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- 6. TRUSTED CONTACTS SCREEN -->
+    <section class="screen" id="screen-contacts">
+
+      <div class="screen-intro">
+        <p class="overline">YOUR CIRCLE OF TRUST</p>
+        <h2>Trusted Contacts</h2>
+        <p>
+          Add sample contacts to explore how a contact list could work.
+        </p>
+      </div>
+
+
+      <article class="card contacts-card">
+
+        <div class="section-title compact">
+          <div>
+            <p class="overline">YOUR PEOPLE</p>
+            <h2>Emergency contact list</h2>
+          </div>
+
+          <span class="tag tag-violet">LOCAL DEMO</span>
+        </div>
+
+
+        <div class="contact-list" id="contact-list">
+
+          <div class="contact">
+            <span class="contact-avatar">P</span>
+
+            <span class="contact-info">
+              <b>Parent / Guardian</b>
+              <small>Primary contact · Sample entry</small>
+            </span>
+
+            <span class="contact-label">Primary</span>
+          </div>
+
+          <div class="contact">
+            <span class="contact-avatar">F</span>
+
+            <span class="contact-info">
+              <b>Close Friend</b>
+              <small>Backup contact · Sample entry</small>
+            </span>
+
+            <span class="contact-label">Backup</span>
+          </div>
+
+        </div>
+
+
+        <div class="add-contact-form">
+
+          <h3>Add a demo contact</h3>
+
+          <div class="two-inputs">
+
+            <div>
+              <label for="contact-name">Name</label>
+              <input id="contact-name" type="text"
+                     placeholder="Contact name">
+            </div>
+
+            <div>
+              <label for="contact-phone">Phone number</label>
+              <input id="contact-phone" type="tel"
+                     placeholder="Phone (display only)">
+            </div>
+
+          </div>
+
+          <button class="button button-primary" id="add-contact">
+            Add contact
+          </button>
+
+          <div class="notice" id="contact-notice">
+            Contacts are stored only in this open page.
+            No message is sent.
+          </div>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <strong>✦ ASTRA</strong>
+      <span>
+        Innovation that listens, technology that protects.
+      </span>
+    </footer>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
